@@ -6,21 +6,17 @@ This repository showcases selected documentation projects and writing samples de
 
 ## Portfolio Contents
 
-- **API Documentation:** OpenAPI specification and Swagger UI documentation for a mock Library Management API.
-- **Technical Articles:** Guides and articles explaining technical concepts and processes.
 - **Product Documentation:** Product updates, feature descriptions, and user-focused documentation.
-- **Setup Guides:** Step-by-step instructions to help users configure and use software.
+- **API Documentation:** OpenAPI specification and Swagger UI documentation for a mock Library Management API.
 - **Professional Background:** Information about my experience, skills, and approach to technical writing.
 
 ## Skills & Tools
 
-- Technical and developer documentation
 - SaaS product documentation
 - API documentation and OpenAPI
 - Markdown and YAML
 - Swagger UI
 - Documentation structure and information architecture
-- Clear, user-focused technical communication
 
 ## Live Portfolio
 
