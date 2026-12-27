@@ -32,15 +32,15 @@ Working Experience
 
 ### Personio (Content Developer, 2022/03 - 2025/10)
 
-* Wrote and maintained customer-facing documentation, guides, and tutorials.
+* Write and maintain customer-facing documentation, guides, and tutorials.
   
-* Documented internal processes and workflows in Confluence.
+* Document internal processes and workflows in Confluence.
   
 * Contributed to defining the company's information architecture, including documentation templates, tagging structures, and Help Center navigation.
   
 * Implemented the company's first AI-powered content creation pipeline, introducing AI into content production workflows.
   
-* Created multimedia content using Clueso.
+* Create multimedia content using Clueso.
 
     
 
