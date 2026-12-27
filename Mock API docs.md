@@ -9,4 +9,4 @@ nav_order: 4
 Complete Mock Library Management API. This is an exercise I developed to get familiar with API documentation. 
 
 ## Link
-https://manualbano-lgtm.github.io/library_mock_api/
+[View the Library Management API documentation](https://manualbano-lgtm.github.io/library_mock_api/)
