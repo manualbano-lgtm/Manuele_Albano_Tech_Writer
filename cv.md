@@ -17,20 +17,32 @@ Senior Writer with 5 years of experience writing customer-facing documentation f
 Working Experience
 ------------------
 
+### Personio (Senior Content Developer, 2025/10 - present)
 
-### Personio (Senior Content Developer, 2022/03 - present)
+* Drive improvements to the AI-powered content creation pipeline, optimizing workflows and increasing efficiency in content production.
+  
+* Evaluate AI tools and emerging technologies to identify opportunities to improve content development processes and output quality.
 
-* Wrote customer-facing documentation and tutorials
+* Lead process improvements and workflow optimization across content creation and documentation.
+
+* Contribute to the development and refinement of AI-supported content production practices.
+
+
   
-* Documented internal processes on Confluence
+
+### Personio (Content Developer, 2022/03 - 2025/10)
+
+* Wrote and maintained customer-facing documentation, guides, and tutorials.
   
-* Helped defining the company's information achitecture (templates, tags, HC navigation)
+* Documented internal processes and workflows in Confluence.
   
-* Implemented the first AI-powered content creation pipeline
+* Contributed to defining the company's information architecture, including documentation templates, tagging structures, and Help Center navigation.
   
-* Created multimedia content with Clueso
+* Implemented the company's first AI-powered content creation pipeline, introducing AI into content production workflows.
+  
+* Created multimedia content using Clueso.
+
     
-
 
 
 ### Keywords Studios (Senior Localization Project Manager, 2019/12 - 2022/02)
