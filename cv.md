@@ -102,7 +102,7 @@ Misc. Information
 
 
 ## Tools
+- Claude
 - Zendesk
 - Confluence
 - Jira
-- Clueso
