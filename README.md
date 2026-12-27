@@ -1,4 +1,4 @@
-# SaaS Technical Writing Portfolio
+# Technical Writing Portfolio
 
 Welcome to my technical writing portfolio!
 
